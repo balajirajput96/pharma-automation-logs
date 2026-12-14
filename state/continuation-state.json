@@ -1,6 +1,6 @@
 {
-  "capturedAt": "2026-12-13T12:00:49Z",
-  "cycle": 572,
+  "capturedAt": "2026-12-14T03:42:47Z",
+  "cycle": 573,
   "cycleLimit": 2400,
   "mission": "GitHub-centered engineering continuation",
   "repositories": [
@@ -251,6 +251,16 @@
       "recentRuns": [
         {
           "conclusion": "success",
+          "createdAt": "2026-12-13T16:07:43Z",
+          "databaseId": 49132034598,
+          "headSha": "71deb160ae22174ca0438d78bdf590637e9cdace",
+          "status": "completed",
+          "updatedAt": "2026-12-13T16:08:33Z",
+          "url": "https://github.com/balajirajput96/antigravity-pharma-dashboard/actions/runs/49132034598",
+          "workflowName": "Dependabot Updates"
+        },
+        {
+          "conclusion": "success",
           "createdAt": "2026-12-13T08:06:38Z",
           "databaseId": 49085297821,
           "headSha": "71deb160ae22174ca0438d78bdf590637e9cdace",
@@ -337,16 +347,6 @@
           "status": "completed",
           "updatedAt": "2026-12-10T19:59:57Z",
           "url": "https://github.com/balajirajput96/antigravity-pharma-dashboard/actions/runs/48634538655",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-09T14:50:49Z",
-          "databaseId": 48328858720,
-          "headSha": "71deb160ae22174ca0438d78bdf590637e9cdace",
-          "status": "completed",
-          "updatedAt": "2026-12-09T14:51:37Z",
-          "url": "https://github.com/balajirajput96/antigravity-pharma-dashboard/actions/runs/48328858720",
           "workflowName": "Dependabot Updates"
         }
       ],
@@ -602,6 +602,36 @@
       "recentRuns": [
         {
           "conclusion": "success",
+          "createdAt": "2026-12-13T22:37:02Z",
+          "databaseId": 49173531403,
+          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
+          "status": "completed",
+          "updatedAt": "2026-12-13T22:37:13Z",
+          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/49173531403",
+          "workflowName": "Hourly GitHub audit continuation"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T18:25:14Z",
+          "databaseId": 49146678143,
+          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
+          "status": "completed",
+          "updatedAt": "2026-12-13T18:25:26Z",
+          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/49146678143",
+          "workflowName": "Automation Control Health"
+        },
+        {
+          "conclusion": "failure",
+          "createdAt": "2026-12-13T17:13:51Z",
+          "databaseId": 49139072194,
+          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
+          "status": "completed",
+          "updatedAt": "2026-12-13T17:17:52Z",
+          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/49139072194",
+          "workflowName": "Dependabot Updates"
+        },
+        {
+          "conclusion": "success",
           "createdAt": "2026-12-13T06:44:47Z",
           "databaseId": 49078194750,
           "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
@@ -669,41 +699,21 @@
           "updatedAt": "2026-12-10T23:09:36Z",
           "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48669030039",
           "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T22:58:51Z",
-          "databaseId": 48667840967,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T23:02:24Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48667840967",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T22:05:46Z",
-          "databaseId": 48658640120,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T22:09:39Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48658640120",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T21:41:33Z",
-          "databaseId": 48654196426,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T21:45:13Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48654196426",
-          "workflowName": "Dependabot Updates"
         }
       ],
       "repository": "balajirajput96/automation-control-center",
       "runsError": null,
       "unresolvedFailures": [
+        {
+          "conclusion": "failure",
+          "createdAt": "2026-12-13T17:13:51Z",
+          "databaseId": 49139072194,
+          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
+          "status": "completed",
+          "updatedAt": "2026-12-13T17:17:52Z",
+          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/49139072194",
+          "workflowName": "Dependabot Updates"
+        },
         {
           "conclusion": "failure",
           "createdAt": "2026-12-10T23:05:56Z",
@@ -712,36 +722,6 @@
           "status": "completed",
           "updatedAt": "2026-12-10T23:09:36Z",
           "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48669030039",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T22:58:51Z",
-          "databaseId": 48667840967,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T23:02:24Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48667840967",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T22:05:46Z",
-          "databaseId": 48658640120,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T22:09:39Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48658640120",
-          "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "failure",
-          "createdAt": "2026-12-10T21:41:33Z",
-          "databaseId": 48654196426,
-          "headSha": "0e245f36ebb812a348bb2abae1eb0042d78a6efe",
-          "status": "completed",
-          "updatedAt": "2026-12-10T21:45:13Z",
-          "url": "https://github.com/balajirajput96/automation-control-center/actions/runs/48654196426",
           "workflowName": "Dependabot Updates"
         }
       ],
@@ -758,6 +738,36 @@
       },
       "metadataError": null,
       "recentRuns": [
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T13:53:37Z",
+          "databaseId": 49118010095,
+          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
+          "status": "completed",
+          "updatedAt": "2026-12-13T13:54:07Z",
+          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/49118010095",
+          "workflowName": "Reel queue continuation"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T13:42:55Z",
+          "databaseId": 49116940376,
+          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
+          "status": "completed",
+          "updatedAt": "2026-12-13T13:43:14Z",
+          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/49116940376",
+          "workflowName": "Daily Repository Maintenance"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T13:41:01Z",
+          "databaseId": 49116753923,
+          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
+          "status": "completed",
+          "updatedAt": "2026-12-13T13:41:30Z",
+          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/49116753923",
+          "workflowName": "Daily Automation Audit"
+        },
         {
           "conclusion": "success",
           "createdAt": "2026-12-12T15:05:37Z",
@@ -827,36 +837,6 @@
           "updatedAt": "2026-12-10T14:51:59Z",
           "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/48572965464",
           "workflowName": "Reel queue continuation"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-10T14:42:17Z",
-          "databaseId": 48571038112,
-          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
-          "status": "completed",
-          "updatedAt": "2026-12-10T14:42:36Z",
-          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/48571038112",
-          "workflowName": "Daily Repository Maintenance"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-10T14:40:23Z",
-          "databaseId": 48570646177,
-          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
-          "status": "completed",
-          "updatedAt": "2026-12-10T14:40:51Z",
-          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/48570646177",
-          "workflowName": "Daily Automation Audit"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-09T11:59:32Z",
-          "databaseId": 48296965879,
-          "headSha": "69a168d9342d63f6417421b0c6f4ced781882f71",
-          "status": "completed",
-          "updatedAt": "2026-12-09T12:00:00Z",
-          "url": "https://github.com/balajirajput96/health-reels-automation/actions/runs/48296965879",
-          "workflowName": "Reel queue continuation"
         }
       ],
       "repository": "balajirajput96/health-reels-automation",
@@ -875,6 +855,16 @@
       },
       "metadataError": null,
       "recentRuns": [
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T19:01:50Z",
+          "databaseId": 49150537735,
+          "headSha": "62b9ebf8254bd87e0a47b662c2abc48225c21374",
+          "status": "completed",
+          "updatedAt": "2026-12-13T19:02:41Z",
+          "url": "https://github.com/balajirajput96/automation-control-center-app/actions/runs/49150537735",
+          "workflowName": "Dependabot Updates"
+        },
         {
           "conclusion": "success",
           "createdAt": "2026-12-10T23:55:57Z",
@@ -964,16 +954,6 @@
           "updatedAt": "2026-12-05T13:52:06Z",
           "url": "https://github.com/balajirajput96/automation-control-center-app/actions/runs/47527261823",
           "workflowName": "Dependabot Updates"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-04T05:20:22Z",
-          "databaseId": 47273125092,
-          "headSha": "62b9ebf8254bd87e0a47b662c2abc48225c21374",
-          "status": "completed",
-          "updatedAt": "2026-12-04T05:21:05Z",
-          "url": "https://github.com/balajirajput96/automation-control-center-app/actions/runs/47273125092",
-          "workflowName": "Dependabot Updates"
         }
       ],
       "repository": "balajirajput96/automation-control-center-app",
@@ -992,6 +972,26 @@
       },
       "metadataError": null,
       "recentRuns": [
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T16:49:19Z",
+          "databaseId": 49136473737,
+          "headSha": "230e7bd6ecb93d45468d37a3b4132edcd2e1bd5b",
+          "status": "completed",
+          "updatedAt": "2026-12-13T16:49:34Z",
+          "url": "https://github.com/balajirajput96/acting-career-automation/actions/runs/49136473737",
+          "workflowName": "Generate Drafts for New Leads"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T16:22:32Z",
+          "databaseId": 49133619042,
+          "headSha": "230e7bd6ecb93d45468d37a3b4132edcd2e1bd5b",
+          "status": "completed",
+          "updatedAt": "2026-12-13T16:22:41Z",
+          "url": "https://github.com/balajirajput96/acting-career-automation/actions/runs/49133619042",
+          "workflowName": "Toolkit Health Check"
+        },
         {
           "conclusion": "success",
           "createdAt": "2026-12-12T17:29:41Z",
@@ -1071,26 +1071,6 @@
           "updatedAt": "2026-12-09T15:13:17Z",
           "url": "https://github.com/balajirajput96/acting-career-automation/actions/runs/48333475079",
           "workflowName": "Toolkit Health Check"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-08T13:46:13Z",
-          "databaseId": 48073764587,
-          "headSha": "230e7bd6ecb93d45468d37a3b4132edcd2e1bd5b",
-          "status": "completed",
-          "updatedAt": "2026-12-08T13:46:32Z",
-          "url": "https://github.com/balajirajput96/acting-career-automation/actions/runs/48073764587",
-          "workflowName": "Generate Drafts for New Leads"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-08T13:31:12Z",
-          "databaseId": 48071027248,
-          "headSha": "230e7bd6ecb93d45468d37a3b4132edcd2e1bd5b",
-          "status": "completed",
-          "updatedAt": "2026-12-08T13:31:21Z",
-          "url": "https://github.com/balajirajput96/acting-career-automation/actions/runs/48071027248",
-          "workflowName": "Toolkit Health Check"
         }
       ],
       "repository": "balajirajput96/acting-career-automation",
@@ -1112,6 +1092,26 @@
       },
       "metadataError": null,
       "recentRuns": [
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-14T02:33:35Z",
+          "databaseId": 49199243816,
+          "headSha": "d0c6f57ced221cf1c8227f6f0fdcdb8774a4f028",
+          "status": "completed",
+          "updatedAt": "2026-12-14T02:33:45Z",
+          "url": "https://github.com/balajirajput96/pharma-outreach-automation/actions/runs/49199243816",
+          "workflowName": "Daily Vadodara Pharma Outreach Automation"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T18:14:30Z",
+          "databaseId": 49145528151,
+          "headSha": "d6e1ad13e21fe2f0a5a36386f49e4ec479490034",
+          "status": "completed",
+          "updatedAt": "2026-12-13T18:14:49Z",
+          "url": "https://github.com/balajirajput96/pharma-outreach-automation/actions/runs/49145528151",
+          "workflowName": "Daily Vadodara Pharma Outreach Automation"
+        },
         {
           "conclusion": "success",
           "createdAt": "2026-12-13T03:04:01Z",
@@ -1191,26 +1191,6 @@
           "updatedAt": "2026-12-09T17:11:47Z",
           "url": "https://github.com/balajirajput96/pharma-outreach-automation/actions/runs/48358559562",
           "workflowName": "Daily Vadodara Pharma Outreach Automation"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-08T22:30:02Z",
-          "databaseId": 48177007044,
-          "headSha": "62f02b3a76384ecd379e5e2d22088a7fdc24e009",
-          "status": "completed",
-          "updatedAt": "2026-12-08T22:30:13Z",
-          "url": "https://github.com/balajirajput96/pharma-outreach-automation/actions/runs/48177007044",
-          "workflowName": "Daily Vadodara Pharma Outreach Automation"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-08T14:46:39Z",
-          "databaseId": 48085445632,
-          "headSha": "42fbf3cee0cf382dd4f12c892b1e19753537e050",
-          "status": "completed",
-          "updatedAt": "2026-12-08T14:46:55Z",
-          "url": "https://github.com/balajirajput96/pharma-outreach-automation/actions/runs/48085445632",
-          "workflowName": "Daily Vadodara Pharma Outreach Automation"
         }
       ],
       "repository": "balajirajput96/pharma-outreach-automation",
@@ -1229,6 +1209,26 @@
       },
       "metadataError": null,
       "recentRuns": [
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T18:13:04Z",
+          "databaseId": 49145377144,
+          "headSha": "62c3d3ff6c3f41719f3eb8f0ded63780c085852a",
+          "status": "completed",
+          "updatedAt": "2026-12-13T18:13:10Z",
+          "url": "https://github.com/balajirajput96/daily-research-reels-automation/actions/runs/49145377144",
+          "workflowName": "Daily research Reel"
+        },
+        {
+          "conclusion": "success",
+          "createdAt": "2026-12-13T12:28:07Z",
+          "databaseId": 49109513142,
+          "headSha": "fd32d688b8b71a50c6d0821eac552babc0df8edd",
+          "status": "completed",
+          "updatedAt": "2026-12-13T12:28:22Z",
+          "url": "https://github.com/balajirajput96/daily-research-reels-automation/actions/runs/49109513142",
+          "workflowName": "Hourly research reel continuation"
+        },
         {
           "conclusion": "success",
           "createdAt": "2026-12-12T23:49:59Z",
@@ -1307,26 +1307,6 @@
           "status": "completed",
           "updatedAt": "2026-12-10T06:37:33Z",
           "url": "https://github.com/balajirajput96/daily-research-reels-automation/actions/runs/48488821527",
-          "workflowName": "Hourly research reel continuation"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-09T17:10:19Z",
-          "databaseId": 48358289137,
-          "headSha": "2adb3e24342b800bdeb108091fab7603038229f1",
-          "status": "completed",
-          "updatedAt": "2026-12-09T17:10:27Z",
-          "url": "https://github.com/balajirajput96/daily-research-reels-automation/actions/runs/48358289137",
-          "workflowName": "Daily research Reel"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-09T16:08:26Z",
-          "databaseId": 48345199182,
-          "headSha": "61335979e66f6634d98d8472d39a80b6c9e02ac5",
-          "status": "completed",
-          "updatedAt": "2026-12-09T16:08:41Z",
-          "url": "https://github.com/balajirajput96/daily-research-reels-automation/actions/runs/48345199182",
           "workflowName": "Hourly research reel continuation"
         }
       ],
@@ -1750,11 +1730,21 @@
       "recentRuns": [
         {
           "conclusion": "",
+          "createdAt": "2026-12-14T03:42:05Z",
+          "databaseId": 49207130423,
+          "headSha": "f8ba62527ae9e57b65080796e509681e00977422",
+          "status": "in_progress",
+          "updatedAt": "2026-12-14T03:42:09Z",
+          "url": "https://github.com/balajirajput96/pharma-automation-logs/actions/runs/49207130423",
+          "workflowName": "Engineering Continuation"
+        },
+        {
+          "conclusion": "success",
           "createdAt": "2026-12-13T11:59:55Z",
           "databaseId": 49106822212,
           "headSha": "4b403cc4b3670af955a4cb2c74af899896c00b17",
-          "status": "in_progress",
-          "updatedAt": "2026-12-13T11:59:59Z",
+          "status": "completed",
+          "updatedAt": "2026-12-13T12:00:56Z",
           "url": "https://github.com/balajirajput96/pharma-automation-logs/actions/runs/49106822212",
           "workflowName": "Engineering Continuation"
         },
@@ -1836,16 +1826,6 @@
           "status": "completed",
           "updatedAt": "2026-12-08T16:18:01Z",
           "url": "https://github.com/balajirajput96/pharma-automation-logs/actions/runs/48103964488",
-          "workflowName": "Engineering Continuation"
-        },
-        {
-          "conclusion": "success",
-          "createdAt": "2026-12-08T04:00:58Z",
-          "databaseId": 47983236990,
-          "headSha": "f4c2cffa1090826a4d174e69351cdfba2e6718eb",
-          "status": "completed",
-          "updatedAt": "2026-12-08T04:01:56Z",
-          "url": "https://github.com/balajirajput96/pharma-automation-logs/actions/runs/47983236990",
           "workflowName": "Engineering Continuation"
         }
       ],
@@ -1986,10 +1966,10 @@
   "schemaVersion": 1,
   "status": "healthy",
   "summary": {
-    "failure": 9,
+    "failure": 7,
     "in_progress": 1,
     "other": 1,
     "queued": 0,
-    "success": 146
+    "success": 148
   }
 }
